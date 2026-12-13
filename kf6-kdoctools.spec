@@ -4,18 +4,18 @@
 # TODO:
 # - runtime Requires if any
 # - package manual pages
-%define		kdeframever	6.32
+%define		kdeframever	6.33
 %define		qtver		5.15.2
 %define		kfname		kdoctools
 
 Summary:	Create documentation from DocBook
 Name:		kf6-%{kfname}
-Version:	6.32.0
+Version:	6.33.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/frameworks/%{kdeframever}/%{kfname}-%{version}.tar.xz
-# Source0-md5:	8a155bc31dbcb5720d679c9863f9961d
+# Source0-md5:	ee6591889a17fce503dde29b86f0de62
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	cmake >= 3.16
@@ -109,46 +109,6 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/man1/meinproc6.1*
 %{_mandir}/man7/kf6options.7*
 %{_mandir}/man7/qt6options.7*
-%{_mandir}/ca/man1/checkXML6.1*
-%{_mandir}/ca/man1/meinproc6.1*
-%{_mandir}/ca/man7/kf6options.7*
-%{_mandir}/ca/man7/qt6options.7*
-%{_mandir}/ca@valencia/man1/checkXML6.1*
-%{_mandir}/ca@valencia/man1/meinproc6.1*
-%{_mandir}/ca@valencia/man7/kf6options.7*
-%{_mandir}/ca@valencia/man7/qt6options.7*
-%{_mandir}/es/man1/checkXML6.1*
-%{_mandir}/es/man7/kf6options.7*
-%{_mandir}/es/man1/meinproc6.1*
-%{_mandir}/es/man7/qt6options.7*
-%{_mandir}/it/man1/checkXML6.1*
-%{_mandir}/it/man1/meinproc6.1*
-%{_mandir}/it/man7/kf6options.7*
-%{_mandir}/it/man7/qt6options.7*
-%{_mandir}/nl/man1/checkXML6.1*
-%{_mandir}/nl/man1/meinproc6.1*
-%{_mandir}/nl/man7/kf6options.7*
-%{_mandir}/nl/man7/qt6options.7*
-%{_mandir}/pt_BR/man1/checkXML6.1*
-%{_mandir}/pt_BR/man1/meinproc6.1*
-%{_mandir}/pt_BR/man7/kf6options.7*
-%{_mandir}/pt_BR/man7/qt6options.7*
-%{_mandir}/ru/man1/checkXML6.1*
-%{_mandir}/ru/man1/meinproc6.1*
-%{_mandir}/ru/man7/kf6options.7*
-%{_mandir}/ru/man7/qt6options.7*
-%{_mandir}/sl/man1/checkXML6.1*
-%{_mandir}/sl/man1/meinproc6.1*
-%{_mandir}/sl/man7/kf6options.7*
-%{_mandir}/sl/man7/qt6options.7*
-%{_mandir}/tr/man1/checkXML6.1*
-%{_mandir}/tr/man1/meinproc6.1*
-%{_mandir}/tr/man7/kf6options.7*
-%{_mandir}/tr/man7/qt6options.7*
-%{_mandir}/uk/man1/checkXML6.1*
-%{_mandir}/uk/man1/meinproc6.1*
-%{_mandir}/uk/man7/kf6options.7*
-%{_mandir}/uk/man7/qt6options.7*
 
 %files devel
 %defattr(644,root,root,755)
